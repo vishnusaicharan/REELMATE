@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.ts linguist-detectable=true
+*.tsx linguist-detectable=true
+*.json linguist-detectable=true
+*.html linguist-detectable=true

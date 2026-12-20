@@ -1,0 +1,8 @@
+{
+  "name": "Reelmate - iPhone Reel Creator Booking",
+  "description": "Shot on iPhone & Android Flagship — professional creators shoot, edit, and deliver reels before your event ends for weddings, vehicle deliveries, brand promotions, and events, or apply to become a creator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
